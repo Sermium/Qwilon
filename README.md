@@ -6,7 +6,7 @@
 
 **Tokenize real-world assets, raise funds for them, and trade them, with KYC built into the token.**
 
-[![CI](https://github.com/Sermium/RWA-EXPERTS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sermium/RWA-EXPERTS/actions/workflows/ci.yml) ![Networks: 4 testnets](https://img.shields.io/badge/networks-4%20testnets-D4AF37) ![Next.js 16](https://img.shields.io/badge/Next.js-16-black) ![Solidity 0.8.20](https://img.shields.io/badge/Solidity-0.8.20-363636)
+[![CI](https://github.com/Sermium/Qwilon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sermium/Qwilon/actions/workflows/ci.yml) ![Networks: 4 testnets](https://img.shields.io/badge/networks-4%20testnets-D4AF37) ![Next.js 16](https://img.shields.io/badge/Next.js-16-black) ![Solidity 0.8.20](https://img.shields.io/badge/Solidity-0.8.20-363636)
 
 [Website](https://qwilon.com) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Contracts](#smart-contracts) · [Status](#project-status)
 
@@ -88,8 +88,8 @@ Each project has its own `package.json`; there is no shared workspace.
 You need [Node.js](https://nodejs.org) 20 or later, and a [Supabase](https://supabase.com) project for the web app.
 
 ```bash
-git clone https://github.com/Sermium/RWA-EXPERTS.git
-cd RWA-EXPERTS
+git clone https://github.com/Sermium/Qwilon.git
+cd Qwilon
 ```
 
 ### Web app
