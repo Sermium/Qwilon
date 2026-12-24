@@ -198,8 +198,9 @@ export default function CompanyPage() {
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-ink-muted mb-8">
             Our platform is deployed across multiple blockchain networks, providing users with 
-            flexibility, low transaction costs, and access to different ecosystems. All our 
-            smart contracts are open source and verified on-chain.
+            flexibility, low transaction costs, and access to different ecosystems. Our 
+            smart contracts are source-available under the Business Source License 1.1 and 
+            verified on-chain.
           </p>
 
           {/* Supported Chains */}
