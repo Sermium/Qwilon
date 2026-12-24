@@ -587,7 +587,7 @@ export default function TeamPage() {
           </div>
           <div className="text-center">
             <Unlock className="w-9 h-9 mx-auto mb-3 text-gold-400" />
-            <h3 className="font-semibold text-ink mb-2">Open Source</h3>
+            <h3 className="font-semibold text-ink mb-2">Transparent</h3>
             <p className="text-ink-muted text-sm">Transparency in code and operations is core to our values.</p>
           </div>
           <div className="text-center">
