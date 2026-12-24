@@ -14,7 +14,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const baselineFile = path.join(root, '.tsc-baseline');
 const tscBin = createRequire(import.meta.url).resolve('typescript/bin/tsc');
 
-const result = spawnSync(process.execPath, [tscBin, '--noEmit', '--pretty', 'false', '--incremental', 'false'], {
+// tsc needs about as much memory as Node allows by default (2 GB on the CI
+// runners), so without a higher limit it runs out of heap on some runs.
+const result = spawnSync(process.execPath, ['--max-old-space-size=4096', tscBin, '--noEmit', '--pretty', 'false', '--incremental', 'false'], {
   cwd: root,
   encoding: 'utf8',
   maxBuffer: 64 * 1024 * 1024,
