@@ -1,6 +1,7 @@
 {
   "name": "rwa-launchpad-evm",
   "version": "1.0.0",
+  "license": "BUSL-1.1",
   "description": "RWA Launchpad EVM Smart Contracts - ERC-3643 Compliant",
   "scripts": {
     "compile": "hardhat compile",

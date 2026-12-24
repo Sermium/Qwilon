@@ -6,7 +6,7 @@
 
 **Tokenize real-world assets, raise funds for them, and trade them, with KYC built into the token.**
 
-[![CI](https://github.com/Sermium/Qwilon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sermium/Qwilon/actions/workflows/ci.yml) ![Networks: 4 testnets](https://img.shields.io/badge/networks-4%20testnets-D4AF37) ![Next.js 16](https://img.shields.io/badge/Next.js-16-black) ![Solidity 0.8.20](https://img.shields.io/badge/Solidity-0.8.20-363636)
+[![CI](https://github.com/Sermium/Qwilon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sermium/Qwilon/actions/workflows/ci.yml) ![Networks: 4 testnets](https://img.shields.io/badge/networks-4%20testnets-D4AF37) ![Next.js 16](https://img.shields.io/badge/Next.js-16-black) ![Solidity 0.8.20](https://img.shields.io/badge/Solidity-0.8.20-363636) [![License: BUSL-1.1](https://img.shields.io/badge/license-BUSL--1.1-blue)](LICENSE)
 
 [Website](https://qwilon.com) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Contracts](#smart-contracts) · [Status](#project-status)
 
@@ -233,6 +233,8 @@ Found a vulnerability? Please email <security@qwilon.com> rather than opening a 
 
 Questions or partnerships: <contact@qwilon.com>
 
-The repository has no license file yet, so no permission to reuse the code is granted. The Solidity files carry their own SPDX identifiers.
+Qwilon is source-available under the [Business Source License 1.1](LICENSE). You may read, copy, modify and test the code, but production use needs a commercial license from Qwilon Ltd. Each version becomes available under the GPL v2.0 or later on December 24, 2030, or four years after it was first published under this license, whichever comes first.
+
+Files with a different SPDX identifier keep that license. These are the contract interfaces, the test mocks and four compliance contracts modelled on ERC-3643 (`ModularCompliance`, `AbstractModule`, `ClaimTopicsRegistry` and `TrustedIssuersRegistry`), plus the abandoned contracts in `contracts useless/`.
 
 *Nothing here is investment advice or an offer to sell securities.*
